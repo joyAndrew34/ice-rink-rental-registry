@@ -1,0 +1,1 @@
+# ice-rink-rental-registry
